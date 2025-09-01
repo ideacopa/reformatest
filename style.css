@@ -1,0 +1,354 @@
+@import url("https://fonts.googleapis.com/css2?family=Playwrite+AU+QLD:wght@100..400&family=Playwrite+VN+Guides&family=Texturina:ital,opsz,wght@0,12..72,100..900;1,12..72,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Neuton:ital,wght@0,200;0,300;0,400;0,700;0,800;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+
+.banner-section {
+  position: relative; /* required for overlay */
+  background-image: url("banner.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 75vh;
+  width: 100%;
+  border-bottom-left-radius: 32px;
+  border-bottom-right-radius: 32px;
+  overflow: hidden; /* keeps rounded corners clean */
+}
+
+.banner-section::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.45); /* adjust darkness */
+  border-radius: inherit; /* matches parent corners */
+  z-index: 0; /* behind text */
+}
+
+/* now make sure your banner content sits above */
+.banner-section > * {
+  position: relative;
+  z-index: 1;
+}
+
+.navbar {
+  width: 100vw;
+  background-color: whitesmoke;
+  height: 45px;
+  padding-bottom: 42px;
+  border-radius: 24px;
+  padding-left: 12px;
+  padding-top: 0px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar-logo {
+  height: 20px;
+  margin-bottom: 5px;
+  margin-left: 8px;
+}
+
+.navbar-links {
+  margin-right: 12px;
+  font-size: 14px;
+  padding-top: 7px;
+  transition: transform 0.2s ease-in, color 0.5s ease;
+  margin-left: auto;
+  color: #30382f;
+  font-weight: 400;
+  margin-bottom: 9px;
+}
+.navbar.scrolled {
+  background-color: #dbeafe !important;
+  transition: background-color 0.3s ease;
+}
+
+.navbar.scrolled .navbar-links {
+  color: #1e3a94 !important;
+}
+
+.navbar-links:hover {
+  transform: scale(1.06);
+  cursor: pointer;
+}
+
+body {
+  background-color: white;
+}
+
+.blue-btn {
+  border-width: 0px;
+  background-color: #1e3a94;
+  border-radius: 24px;
+  height: 28px;
+  transition: transform 0.2s ease-in;
+  font-size: 13px;
+  padding: 13px;
+  color: white;
+  font-weight: bold;
+  padding-bottom: 33px;
+  font-style: italic;
+  font-family: "Texturina";
+  width: 112px;
+}
+.blue-btn:hover {
+  transform: scale(1.06);
+
+  cursor: pointer;
+}
+
+.banner-text {
+  padding: 80px;
+  color: #ffffff;
+  font-family: "Neuton";
+}
+
+.banner-name {
+  font-size: 40px;
+  text-shadow: #bcd38b;
+}
+.banner-donate-btn {
+  border-width: 0px;
+  background-color: whitesmoke;
+  border-radius: 24px;
+  height: 28px;
+  width: 124px;
+  transition: transform 0.2s ease-in;
+  font-size: 13px;
+  padding: 13px;
+  padding-top: 50;
+  color: #1e3a94;
+  font-weight: bolder;
+  padding-bottom: 33px;
+  font-style: italic;
+  font-family: "Texturina";
+  margin-right: 10px;
+}
+.banner-donate-btn:hover {
+  transform: scale(1.06);
+
+  cursor: pointer;
+}
+
+.banner-learn-btn {
+  border-width: 2px;
+  background-color: transparent;
+  border-style: groove;
+  border-color: whitesmoke;
+  border-radius: 24px;
+  height: 28px;
+  width: 124px;
+  transition: transform 0.2s ease-in;
+  font-size: 13px;
+  padding: 13px;
+  padding-top: 50;
+  color: whitesmoke;
+  font-weight: bolder;
+  padding-bottom: 33px;
+  font-style: italic;
+  font-family: "Texturina";
+}
+.banner-learn-btn:hover {
+  transform: scale(1.06);
+
+  cursor: pointer;
+}
+.banner-slogan {
+  font-style: italic;
+}
+.slogan-span {
+  font-size: 20px;
+}
+.subsection-heading {
+  font-family: "Lora", serif;
+  font-size: 32px;
+  margin-bottom: 1px;
+  color: #1e3a94;
+}
+
+.heading-underline {
+  border: none; /* remove default */
+  height: 4px; /* thickness */
+  background-color: #face85; /* your color */
+  border-radius: 2px;
+  width: 110px;
+  margin: auto;
+  /* optional: soften edges */
+  margin-bottom: 16px;
+}
+.story-img {
+  width: 100%;
+  border-radius: 16px;
+}
+.subsection-para {
+  font-family: "Texturina";
+  font-size: 13px;
+  margin-bottom: 12px;
+  color: #30382f;
+}
+.icon-holder {
+  background-color: #dbeafe;
+  width: 60px; /* same width */
+  height: 60px; /* same height */
+  border-radius: 50%; /* perfect circle */
+  display: flex; /* center the icon */
+  justify-content: center;
+  align-items: center;
+}
+
+.icons {
+  font-size: 28px;
+  color: #1e3a94;
+}
+.about-span {
+  font-style: normal;
+  font-weight: bold;
+  font-size: 16px;
+  color: #1e3a94;
+}
+.about-icon-text {
+  color: #60655c;
+  font-style: italic;
+  font-size: 14px;
+  margin-left: 8px;
+  padding-top: 3px;
+  margin-right: 20px;
+}
+.about-icon-container {
+  margin: 12px;
+}
+
+.life-impacted {
+  font-size: 11px !important;
+}
+.bgshade {
+  background-color: #f5faff;
+}
+
+.mission-card {
+  background-color: white;
+  padding: 16px;
+  border-radius: 18px;
+  color: #1e3a94;
+  margin-top: 20px;
+  font-family: "Lora";
+  height: 220px;
+}
+.card-heading {
+  font-size: 22px;
+  margin-top: 5px;
+}
+.card-para {
+  font-family: "Texturina";
+  color: #777d71;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.vol-card {
+  background-color: #f5faff;
+  padding: 16px;
+  border-radius: 18px;
+  color: #1e3a94;
+  margin-top: 20px;
+  font-family: "Lora";
+  height: 220px;
+}
+.card-info {
+  background-color: #dbeafe;
+  font-size: 9px;
+  font-weight: bold;
+  width: 90px;
+  border-radius: 16px;
+}
+.review-card {
+  background-color: white;
+  padding: 16px;
+  border-radius: 8px;
+  color: #1e3a94;
+  margin-top: 20px;
+  font-family: "Lora";
+  height: 280px;
+}
+.review-name {
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.review-holder1 {
+  background-image: url("review1.jpeg");
+  background-size: contain;
+  width: 60px; /* same width */
+  height: 60px; /* same height */
+  border-radius: 50%; /* perfect circle */
+  display: flex; /* center the icon */
+  justify-content: center;
+  align-items: center;
+}
+.review-holder2 {
+  background-image: url("review2.jpeg");
+  background-size: contain;
+  width: 60px; /* same width */
+  height: 60px; /* same height */
+  border-radius: 50%; /* perfect circle */
+  display: flex; /* center the icon */
+  justify-content: center;
+  align-items: center;
+}
+.review-holder3 {
+  background-image: url("review3.jpeg");
+  background-size: contain;
+  width: 60px; /* same width */
+  height: 60px; /* same height */
+  border-radius: 50%; /* perfect circle */
+  display: flex; /* center the icon */
+  justify-content: center;
+  align-items: center;
+}
+
+.form-btn {
+  background-color: #1e3a94;
+  font-style: italic;
+  font-family: "Texturina";
+  color: white;
+}
+.form-heading {
+  color: #1e3a94;
+  font-family: "lora";
+}
+
+.contact-heading {
+  font-family: "Lora", serif;
+  font-size: 28px;
+  margin-bottom: 1px;
+  color: #1e3a94;
+}
+
+.contact-icon-holder {
+  background-color: #dbeafe;
+  width: 45px; /* smaller width */
+  height: 45px; /* smaller height */
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contact-icons {
+  font-size: 20px;
+  color: #1e3a94;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.footer {
+  background-color: #1e3a94;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  font-size: 12px;
+  text-align: center;
+  color: #b6bbc963;
+  font-style: italic;
+}
